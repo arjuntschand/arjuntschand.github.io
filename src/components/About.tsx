@@ -4,7 +4,7 @@ import { SectionHeading } from './SectionHeading';
 import { COURSEWORK } from '../data/skills';
 
 const STATS = [
-  { label: 'Major', value: 'ECE + CS' },
+  { label: 'Major', value: 'ECE' },
   { label: 'Grad', value: 'May 2027' },
   { label: 'Degree', value: 'BSE' },
   { label: 'GPA', value: '3.83 / 4.00' },
@@ -32,7 +32,7 @@ export function About() {
               <span className="font-medium text-ink-900 dark:text-white">Duke University</span>{' '}
               studying{' '}
               <span className="font-medium text-ink-900 dark:text-white">
-                Electrical and Computer Engineering and Computer Science
+                Electrical and Computer Engineering
               </span>
               , graduating in May 2027. My work sits at the intersection of applied machine
               learning and software systems engineering.

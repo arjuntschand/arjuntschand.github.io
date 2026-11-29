@@ -48,7 +48,7 @@ export const FEATURED_PROJECTS: Project[] = [
     category: 'embedded',
     tags: ['Raspberry Pi', 'TensorFlow', 'Flask', 'SQL', 'Swift'],
     bullets: [
-      'Trained a real-time TensorFlow CNN on a custom labeled dataset (drowning, swimming, empty pool) reaching 96% accuracy',
+      'Trained a real-time TensorFlow CNN on a custom labeled dataset (drowning, swimming, empty pool) reaching 90% accuracy',
       'Built a Flask + SQL backend and a Swift iOS app streaming live video with sub-2-second drowning alerts',
       'Self-filed USPTO provisional patent: Intelligent Audio-Visual Observation System to Detect Pool Drownings',
     ],

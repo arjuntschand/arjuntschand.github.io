@@ -109,7 +109,7 @@ export function Hero() {
             variants={fadeUp}
             className="mt-14 flex flex-wrap items-center gap-x-8 gap-y-3 font-mono text-xs uppercase tracking-[0.16em] text-ink-400 dark:text-ink-500"
           >
-            <span>Duke ECE + CS</span>
+            <span>Duke ECE</span>
             <span aria-hidden className="hidden h-px w-6 bg-ink-200 dark:bg-ink-700 sm:block" />
             <span>Bloomberg LP</span>
             <span aria-hidden className="hidden h-px w-6 bg-ink-200 dark:bg-ink-700 sm:block" />

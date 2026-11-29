@@ -4,9 +4,9 @@ export const RESUME_URL = '/resume.pdf';
 
 export const SITE = {
   name: 'Arjun Tschand',
-  role: 'Duke ECE + CS ’27',
+  role: 'Duke ECE ’27',
   headline:
-    'ML research, applied ML, and systems. Duke ECE + CS ’27.',
+    'ML research, applied ML, and systems. Duke ECE ’27.',
   subheadline:
     'Two-time SWE intern at Bloomberg LP, data science and AI intern at SoFi, and ML researcher at the Zavlanos Lab.',
   location: 'Durham, NC',
