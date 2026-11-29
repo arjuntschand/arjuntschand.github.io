@@ -1,6 +1,7 @@
 // Site-wide configuration. Edit values here to update the site.
 // Resume PDF lives at public/resume.pdf and is served at /resume.pdf.
-export const RESUME_URL = '/resume.pdf';
+// The ?v= suffix changes on every build so a refreshed PDF is never served from cache.
+export const RESUME_URL = `/resume.pdf?v=${__BUILD_ID__}`;
 
 export const SITE = {
   name: 'Arjun Tschand',
