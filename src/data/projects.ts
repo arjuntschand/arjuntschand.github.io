@@ -44,7 +44,7 @@ export const FEATURED_PROJECTS: Project[] = [
     title: 'Realtime Drowning Detection',
     blurb:
       'Embedded Raspberry Pi system for poolside drowning detection with sub-2-second iOS alerts.',
-    date: 'Jan 2024 — Jun 2024',
+    date: 'Aug 2022 — Jan 2024',
     category: 'embedded',
     tags: ['Raspberry Pi', 'TensorFlow', 'Flask', 'SQL', 'Swift'],
     bullets: [
